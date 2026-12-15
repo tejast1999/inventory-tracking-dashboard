@@ -77,9 +77,6 @@ Add your Power BI dashboard screenshots here.
 
 The dashboard provides a centralized view of inventory performance, helping businesses monitor stock availability, understand inventory movements, and make informed replenishment decisions.
 
-## Disclaimer
-
-This repository is intended for portfolio and demonstration purposes. Any business data used in this project should be anonymized or replaced with sample data.
 
 ## Contact
 
