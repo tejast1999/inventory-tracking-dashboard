@@ -1,82 +1,74 @@
 # Inventory Tracking Dashboard
 
-**Inventory Analytics & Stock Monitoring Solution**
+**Professional Business Intelligence Project**
 
-Excel | Power BI | MySQL | SQL | Power Query | DAX
+SQL | Power BI | Excel | Power Query | DAX
 
-## Overview
+## About the Project
 
-### About the Project
+The Inventory Tracking Dashboard was developed as part of my professional experience to monitor inventory performance, track stock movements, and improve visibility into product availability.
 
-The Inventory Tracking Dashboard is a business intelligence project designed to monitor inventory levels, analyze stock movements, and track product availability.
+The solution involved extracting and transforming inventory data, developing a structured data model, and creating interactive Power BI reports to support inventory monitoring and replenishment decisions.
 
-The project focuses on transforming raw inventory data into meaningful insights using SQL, Excel, and Power BI.
+## Business Objectives
 
-It helps businesses monitor inventory performance, identify stock-related issues, and support data-driven replenishment decisions.
+- Monitor inventory levels and product availability.
+- Track stock movement across inventory records.
+- Identify low-stock and inventory-related issues.
+- Provide visibility into inventory performance.
+- Support data-driven replenishment decisions.
 
-## Key Features
+## Technical Implementation
 
-### 📦 Inventory Monitoring
-- Track available stock levels across products.
-- Monitor inventory distribution and item availability.
-- Identify products with low or critical stock levels.
+**1. Data Extraction**
+- Used SQL queries to retrieve inventory information from MySQL databases.
+- Applied joins and aggregations to combine relevant inventory records.
 
-### 📊 Stock Movement Analysis
-- Analyze inventory inflow and outflow.
-- Monitor stock movement patterns.
-- Identify products with significant inventory changes.
+**2. Data Transformation**
+- Used Power Query to clean, transform, and prepare datasets.
+- Standardized data for consistent reporting and analysis.
 
-### 🔍 Inventory Insights
-- Analyze product-wise inventory performance.
-- Identify potential stock shortages.
-- Support inventory planning and replenishment decisions.
+**3. Data Modeling**
+- Designed relationships between relevant tables in Power BI.
+- Structured the data model to support inventory analysis.
 
-### 📈 Interactive Dashboard
-- Interactive Power BI visualizations.
-- KPI-based inventory monitoring.
-- Dynamic filtering for detailed analysis.
+**4. DAX Development**
+- Developed DAX measures to calculate inventory KPIs.
+- Created calculations for stock levels, stock movement, and item availability.
 
-## Tech Stack
+**5. Dashboard Development**
+- Built interactive Power BI reports.
+- Designed KPI-based visualizations for inventory monitoring.
+- Enabled detailed analysis through interactive filtering.
+
+## Tools & Technologies
 
 | Category | Technologies |
 |---|---|
-| Data Extraction | MySQL, SQL |
-| Data Transformation | Power Query, Excel |
-| Data Modeling | Power BI |
+| Database | MySQL |
+| Query Language | SQL |
+| Data Transformation | Power Query |
+| Data Visualization | Power BI |
 | Calculations | DAX |
-| Visualization | Power BI, Excel |
-| Tools | MySQL Workbench, Power BI Desktop |
-
-## Project Workflow
-
-1. **Data Extraction** — Extracted inventory records using SQL queries, joins, and aggregations.
-2. **Data Cleaning** — Cleaned and transformed raw datasets using Power Query.
-3. **Data Modeling** — Designed relationships between tables to establish a structured data model.
-4. **DAX Calculations** — Created measures to calculate stock levels, stock movement, and product availability.
-5. **Dashboard Development** — Built interactive visualizations to monitor inventory performance.
-6. **Business Insights** — Analyzed inventory patterns to support replenishment and stock management decisions.
-
-## Dashboard Preview
-
-Add your Power BI dashboard screenshots here.
-
-`![Inventory Dashboard](images/inventory-dashboard.png)`
+| Reporting | Excel |
 
 ## Key Skills Demonstrated
 
-- SQL Queries, Joins and Aggregations
+- SQL Data Extraction
 - Data Cleaning and Transformation
-- Power Query
 - Power BI Data Modeling
 - DAX Measures
-- KPI Development
 - Inventory Analytics
-- Data Visualization
+- Dashboard Development
+- Business Intelligence
 
-## Business Value
+## Project Confidentiality
 
-The dashboard provides a centralized view of inventory performance, helping businesses monitor stock availability, understand inventory movements, and make informed replenishment decisions.
+This project was developed professionally using proprietary company data and internal business systems.
 
+Due to confidentiality restrictions, the original dashboard files, datasets, screenshots, SQL scripts, and company-specific information are not publicly available in this repository.
+
+This repository serves as a technical overview of my project experience and contributions.
 
 ## Contact
 
